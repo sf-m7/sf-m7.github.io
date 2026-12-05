@@ -348,11 +348,11 @@ document.querySelectorAll('[data-reveal-lines] .line').forEach((line) => {
 // Audience switcher: clicking a label swaps the headline copy
 // ============================================
 const bios = {
-  anyone: ["Hi, I'm Saif — ", "I find the gap between", "what a product is worth and what it captures.", "Then I close it."],
-  Hiring_Managers: ["I've built from zero", "and fixed what leaks —", "most PMs get good at one.", "I've shipped proof of both."],
-  Founders: ["I took a product", "from thesis to live", "with $0 infrastructure —", "give me the zero."],
-  Growth_Teams: ["I've closed 200+ deals", "and cut workflows 60% —", "I know the funnel from", "both sides of the glass."],
-  Data_Teams: ["I build the metric", "that can't be gamed,", "then the product", "that sells the truth."],
+  anyone: ["Hi, I'm Saif — ", "I study why firms in markets", "without transparency decide as they do.", "Then I build tools to make it visible."],
+  Hiring_Managers: ["I turn a messy question", "into a shipped product —", "Khabar live, Insta-Hired", "validated for under $50."],
+  Founders: ["I validate before I build:", "four rounds, three MVPs,", "under $50 —", "then I direct the build."],
+  Growth_Teams: ["I watch what firms do,", "not what they report —", "prices, stock, discounts,", "recorded daily."],
+  Data_Teams: ["I build data that", "doesn't rely on self-reports,", "then ask what it changes", "for the firms inside it."],
 };
 
 const audienceButtons = document.querySelectorAll('.audience');
